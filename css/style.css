@@ -1,0 +1,113 @@
+
+.animation1{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-color: #3A0519;
+    left: 0;
+    animation-name: car1;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes  car1{
+    50%{ background-color: #B12C00;}
+    100%{background-color: #FFCC00;
+        left: 93vw;}
+}
+
+.animation2{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-color: #670D2F;
+    right: 0;
+    animation-name: car2;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    animation-delay: 3s;
+    top:150px;
+}
+
+@keyframes  car2{
+    50%{ background-color: #B12C00;
+    margin-right: auto;}
+    100%{background-color: #FFCC00;
+        right: 93vw;}
+}
+
+.animation3{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-color: #A53860;
+    left: 0;
+    animation-name: car3;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    animation-delay: 6s;
+    top: 300px;
+}
+
+@keyframes  car3{
+    50%{ background-color: #B12C00;}
+    100%{background-color: #FFCC00;
+        left: 93vw;}
+}
+
+.animation4{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-color: #3A0519;
+    right: 0;
+    animation-name: car4;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    animation-delay: 9s;
+    top: 450px;
+}
+
+@keyframes  car4{
+    50%{ background-color: #B12C00;}
+    100%{background-color: #FFCC00;
+        right: 93vw;}
+}
+
+.animation5{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-color: #EF88AD;
+    left: 0;
+    animation-name: car5;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    animation-delay: 12s;
+    top: 600px;
+}
+
+@keyframes  car5{
+    50%{ background-color: #B12C00;}
+    100%{background-color: #FFCC00;
+        left: 93vw;}
+}
+
+.animation6{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    background-color: #E45A92;
+    right: 0;
+    animation-name: car6;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    animation-delay: 15s;
+    top: 750px;
+}
+
+@keyframes  car6{
+    50%{ background-color: #B12C00;}
+    100%{background-color: #FFCC00;
+        right: 93vw;}
+}
